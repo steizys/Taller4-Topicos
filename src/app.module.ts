@@ -2,6 +2,9 @@ import { Module } from '@nestjs/common';
 import { createObserveModule } from '@nestjs/observe';
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
+import { APP_INTERCEPTOR } from '@nestjs/core';
+import { AuditoriaInterceptor } from './aspects/auditoria.interceptor';
+import { LoggingInterceptor } from './aspects/logging.interceptor';
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 
@@ -17,6 +20,10 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
     }),
   ],
   controllers: [AppController],
-  providers: [AppService],
+  providers: [
+    AppService,
+  { provide: APP_INTERCEPTOR, useClass: LoggingInterceptor },
+  { provide: APP_INTERCEPTOR, useClass: AuditoriaInterceptor },
+],
 })
 export class AppModule {}

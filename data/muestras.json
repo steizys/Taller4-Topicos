@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1",
+    "titulo": "Cristal azul pulsante",
+    "descripcion": "Formación cristalina que emite radiación en intervalos regulares.",
+    "estado": "Quarantined",
+    "propiedades": ["Crystalline", "Radioactive"],
+    "fechaRecoleccion": "2026-11-20",
+    "sector": "Cráter Norte"
+  },
+  {
+    "id": "2",
+    "titulo": "Biopelícula subterránea",
+    "descripcion": "Capa orgánica adherida a la roca que reacciona a la luz.",
+    "estado": "Scanning",
+    "propiedades": ["Organic"],
+    "fechaRecoleccion": "2026-12-02",
+    "sector": "Subsuelo Alpha"
+  },
+  {
+    "id": "3",
+    "titulo": "Sedimento abisal inestable",
+    "descripcion": "Sedimento oscuro que libera gas al aumentar la temperatura.",
+    "estado": "Cataloged",
+    "propiedades": ["Volatile", "Organic"],
+    "fechaRecoleccion": "2026-10-15",
+    "sector": "Zona Abisal"
+  }
+]
