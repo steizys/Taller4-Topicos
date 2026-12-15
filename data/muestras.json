@@ -1,6 +1,6 @@
 [
   {
-    "id": "1",
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c01",
     "titulo": "Cristal azul pulsante",
     "descripcion": "Formación cristalina que emite radiación en intervalos regulares.",
     "estado": "Quarantined",
@@ -9,7 +9,7 @@
     "sector": "Cráter Norte"
   },
   {
-    "id": "2",
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c02",
     "titulo": "Biopelícula subterránea",
     "descripcion": "Capa orgánica adherida a la roca que reacciona a la luz.",
     "estado": "Scanning",
@@ -18,7 +18,7 @@
     "sector": "Subsuelo Alpha"
   },
   {
-    "id": "3",
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c03",
     "titulo": "Sedimento abisal inestable",
     "descripcion": "Sedimento oscuro que libera gas al aumentar la temperatura.",
     "estado": "Cataloged",
