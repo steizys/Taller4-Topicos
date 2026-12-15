@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catálogo de Muestras Planetarias</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>Base de Exploración Planetaria</h1>
+        <p>Elaborado por: Gabriela Cantos, Steizy Fornica y Amelie Moreno</p>
+      </div>
+      <div class="api-switch">
+        <label for="apiMode">API activa:</label>
+        <select id="apiMode">
+          <option value="rest">REST (/muestras)</option>
+          <option value="graphql">GraphQL (/graphql)</option>
+        </select>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="card form-card">
+        <h2 id="formTitle">Registrar nueva muestra</h2>
+        <div id="feedback" class="feedback hidden"></div>
+
+        <form id="sampleForm">
+          <input type="hidden" id="sampleId" />
+
+          <label>
+            Título
+            <input type="text" id="titulo" required placeholder="Ej. Cristal azul pulsante" />
+          </label>
+
+          <label>
+            Descripción
+            <textarea id="descripcion" rows="3" required placeholder="Detalles observados en campo..."></textarea>
+          </label>
+
+          <div class="row">
+            <label>
+              Estado actual
+              <select id="estado" required>
+                <option value="Quarantined">Quarantined</option>
+                <option value="Scanning">Scanning</option>
+                <option value="Cataloged">Cataloged</option>
+                <option value="Decommissioned">Decommissioned</option>
+              </select>
+            </label>
+
+            <label>
+              Sector / Bioma
+              <select id="sector" required>
+                <option value="Cráter Norte">Cráter Norte</option>
+                <option value="Subsuelo Alpha">Subsuelo Alpha</option>
+                <option value="Zona Abisal">Zona Abisal</option>
+              </select>
+            </label>
+          </div>
+
+          <label>
+            Fecha de recolección
+            <input type="date" id="fechaRecoleccion" required />
+          </label>
+
+          <fieldset class="props-group">
+            <legend>Propiedades detectadas</legend>
+            <label><input type="checkbox" name="propiedades" value="Radioactive" /> Radioactive</label>
+            <label><input type="checkbox" name="propiedades" value="Organic" /> Organic</label>
+            <label><input type="checkbox" name="propiedades" value="Crystalline" /> Crystalline</label>
+            <label><input type="checkbox" name="propiedades" value="Volatile" /> Volatile</label>
+          </fieldset>
+
+          <div class="actions">
+            <button type="submit" id="submitBtn" class="btn primary">Guardar muestra</button>
+            <button type="button" id="cancelBtn" class="btn secondary hidden">Cancelar edición</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="card list-card">
+        <div class="list-header">
+          <h2>Muestras catalogadas</h2>
+          <div class="filters">
+            <select id="filterEstado">
+              <option value="">Todos los estados</option>
+              <option value="Quarantined">Quarantined</option>
+              <option value="Scanning">Scanning</option>
+              <option value="Cataloged">Cataloged</option>
+              <option value="Decommissioned">Decommissioned</option>
+            </select>
+            <select id="filterSector">
+              <option value="">Todos los sectores</option>
+              <option value="Cráter Norte">Cráter Norte</option>
+              <option value="Subsuelo Alpha">Subsuelo Alpha</option>
+              <option value="Zona Abisal">Zona Abisal</option>
+            </select>
+            <button type="button" id="refreshBtn" class="btn secondary">Recargar</button>
+          </div>
+        </div>
+
+        <div id="samplesList" class="samples-grid"></div>
+      </section>
+    </main>
+  </body>
+</html>

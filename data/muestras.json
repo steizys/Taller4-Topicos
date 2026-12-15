@@ -4,7 +4,10 @@
     "titulo": "Cristal azul pulsante",
     "descripcion": "Formación cristalina que emite radiación en intervalos regulares.",
     "estado": "Quarantined",
-    "propiedades": ["Crystalline", "Radioactive"],
+    "propiedades": [
+      "Crystalline",
+      "Radioactive"
+    ],
     "fechaRecoleccion": "2026-11-20",
     "sector": "Cráter Norte"
   },
@@ -13,7 +16,9 @@
     "titulo": "Biopelícula subterránea",
     "descripcion": "Capa orgánica adherida a la roca que reacciona a la luz.",
     "estado": "Scanning",
-    "propiedades": ["Organic"],
+    "propiedades": [
+      "Organic"
+    ],
     "fechaRecoleccion": "2026-12-02",
     "sector": "Subsuelo Alpha"
   },
@@ -22,8 +27,26 @@
     "titulo": "Sedimento abisal inestable",
     "descripcion": "Sedimento oscuro que libera gas al aumentar la temperatura.",
     "estado": "Cataloged",
-    "propiedades": ["Volatile", "Organic"],
+    "propiedades": [
+      "Organic",
+      "Crystalline",
+      "Volatile"
+    ],
     "fechaRecoleccion": "2026-10-15",
     "sector": "Zona Abisal"
+  },
+  {
+    "id": "e8ffac35-e772-49b0-b978-6babcf1ea515",
+    "titulo": "Muestra De Prueba",
+    "descripcion": "Esta muestra es meramente para probar la funcionalidad.",
+    "estado": "Scanning",
+    "propiedades": [
+      "Radioactive",
+      "Organic",
+      "Crystalline",
+      "Volatile"
+    ],
+    "fechaRecoleccion": "2026-12-19",
+    "sector": "Subsuelo Alpha"
   }
 ]
